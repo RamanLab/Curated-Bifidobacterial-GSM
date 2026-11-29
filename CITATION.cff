@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "Curated Bifidobacterial GSMs"
+type: software
+abstract: "Curated genome-scale metabolic models for 36 strains of Bifidobacterium, the key gut commensals of breastfed infants, with the MATLAB analysis scripts behind the study."
+authors:
+  - given-names: "Devika N"
+    family-names: "T"
+  - given-names: "Karthik"
+    family-names: "Raman"
+repository-code: "https://github.com/RamanLab/Curated-Bifidobacterial-GSM"
+url: "https://ramanlab.github.io/software/curated-bifidobacterial-gsm/"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Deciphering the metabolic capabilities of Bifidobacteria using genome-scale metabolic models"
+  authors:
+    - given-names: "Devika N"
+      family-names: "T"
+    - given-names: "Karthik"
+      family-names: "Raman"
+  journal: "Scientific Reports"
+  year: 2019
+  volume: "9"
+  start: "18222"
+  doi: "10.1038/s41598-019-54696-9"
+
