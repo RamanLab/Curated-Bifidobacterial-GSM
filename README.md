@@ -1,4 +1,6 @@
 # Curated-Bifidobacterial-GEM
+
+[![Paper](https://img.shields.io/badge/Scientific_Reports-10.1038%2Fs41598--019--54696--9-2ea44f)](https://doi.org/10.1038/s41598-019-54696-9) [![Project page](https://img.shields.io/badge/Project_page-ramanlab.github.io-ee2128)](https://ramanlab.github.io/software/curated-bifidobacterial-gsm/) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 Expanded genome-scale metabolic models of Bifidobacteria
 
 This Repository contians the curated genome-scale metabolic models of 36 strains of Bifidobacterium.
@@ -18,13 +20,29 @@ All simulations in this study were performed on MATLAB 2016a (Mathworks Inc., US
 2. Cobra Toolbox version 2
 3. Fast-SL
 
+## Citation
 
+If you use Curated Bifidobacterial GSMs in your work, please cite:
 
+> Devika N T, Karthik Raman (2019). Deciphering the metabolic capabilities of Bifidobacteria using genome-scale metabolic models. *Scientific Reports* **9**:18222. [doi:10.1038/s41598-019-54696-9](https://doi.org/10.1038/s41598-019-54696-9)
 
+```bibtex
+@article{T2019Deciphering,
+  author  = {Devika N T and Karthik Raman},
+  title   = {Deciphering the metabolic capabilities of Bifidobacteria using genome-scale metabolic models},
+  journal = {Scientific Reports},
+  year    = {2019},
+  volume  = {9},
+  pages   = {18222},
+  doi     = {10.1038/s41598-019-54696-9}
+}
+```
 
+## Learn more
 
+- **Project page:** [ramanlab.github.io/software/curated-bifidobacterial-gsm](https://ramanlab.github.io/software/curated-bifidobacterial-gsm/): an overview, how others have used it, and related publications
+- **Lab:** [Computational Systems Biology Lab, IIT Madras](https://ramanlab.github.io/)
 
+## License
 
-
-
-
+Released under the [MIT License](LICENSE).
